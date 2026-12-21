@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">E5 Editor de fotos</string>
+    <string name="info">%1$d x %2$d px · %3$d KB en memoria</string>
+    <string name="elegir">Elegir foto</string>
+    <string name="rotar">Rotar 90°</string>
+    <string name="gris">Escala de grises</string>
+    <string name="brillo">Brillo: %1$d</string>
+    <string name="contraste">Contraste: %1$.2f</string>
+    <string name="calidad">Calidad: %1$d</string>
+    <string name="comparar">Comparar</string>
+    <string name="guardar">Guardar</string>
+    <string name="guardada">Guardada en la galería (Pictures/UD3)</string>
+    <string name="error_guardar">No se ha podido guardar la foto</string>
+    <string name="requiere_android10">Guardar en la galería necesita Android 10 o superior</string>
+    <string name="desc_imagen">Imagen que se está editando</string>
+</resources>
