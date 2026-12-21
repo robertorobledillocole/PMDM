@@ -1,4 +1,4 @@
-# E3 · Reproductor de vídeo
+# E3 - Reproductor de vídeo
 
 <ins>ROBERTO ROBLEDILLO SÁNCHEZ 2ºDAM</ins>
 

@@ -1,4 +1,4 @@
-# E5 · Editor de fotos
+# E5 - Editor de fotos
 
 <ins>ROBERTO ROBLEDILLO SÁNCHEZ 2ºDAM</ins>
 

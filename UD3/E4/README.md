@@ -1,4 +1,4 @@
-# E4 · Grabadora de notas de voz
+# E4 - Grabadora de notas de voz
 
 <ins>ROBERTO ROBLEDILLO SÁNCHEZ 2ºDAM</ins>
 

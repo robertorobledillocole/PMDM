@@ -5,7 +5,7 @@
 ## Niveles hechos
 
 - **Nivel 1:** la barra de progreso avanza mientras suena (un `Handler` lee `getCurrentPosition()` cada 200 ms) y, si la muevo con el dedo, la música salta a ese punto (solo cuando `fromUser` es `true`). Debajo sale el tiempo en formato `0:12 / 0:20`.
-- **Nivel 2:** lista de pistas hecha con la clase `Pista` (`titulo` y `resId`). Botones Anterior y Siguiente con lista circular (después de la última va a la primera), texto «2/4 · Título» y, al terminar una pista, empieza sola la siguiente (`onCompletion`).
+- **Nivel 2:** lista de pistas hecha con la clase `Pista` (`titulo` y `resId`). Botones Anterior y Siguiente con lista circular (después de la última va a la primera), texto «2/4 - Título» y, al terminar una pista, empieza sola la siguiente (`onCompletion`).
   (El proyecto solo traía `pista1.mp3`, así que he añadido `pista2.mp3` y `pista3.mp3` de prueba.)
 - **Reto:**
 - He metido `pista_rota.mp3` en la lista. Al llegar a ella salta `onError`, la app avisa con un Toast y pasa sola a la siguiente sin cerrarse.
